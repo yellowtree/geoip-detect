@@ -95,6 +95,7 @@ include_once(GEOIP_PLUGIN_DIR . '/data-sources/precision.php');
 include_once(GEOIP_PLUGIN_DIR . '/data-sources/header.php');
 include_once(GEOIP_PLUGIN_DIR . '/data-sources/ipstack.php');
 include_once(GEOIP_PLUGIN_DIR . '/data-sources/fastah.php');
+include_once(GEOIP_PLUGIN_DIR . '/data-sources/ipwho.php');
 
 // You can define these constants in your theme/plugin if you like.
 
